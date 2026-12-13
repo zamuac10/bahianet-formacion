@@ -15,7 +15,6 @@ jobs:
       - name: Comprobar la web
         run: bash scripts/comprobar.sh
       - name: Empaquetar sitio
-        if: github.event_name == 'push'
         uses: actions/upload-pages-artifact@v4
         with:
           path: sitio/
